@@ -1,16 +1,17 @@
 """Fresh Start Advice: one line for someone starting over.
 
-The line shrinks a beginning that feels too big to fix into one
-small thing the hands can finish today: wash one cup, dry it, and
-put it away. A finished thing held in the hands is warm, concrete
-proof that today can be put right, one cup at a time.
+The line moves the first step to tonight, where anyone can do it
+alone: tuck a note in a coat pocket with one name to greet
+tomorrow. The greeting is planned tonight and carried out
+tomorrow, so the new beginning starts with a face in it and
+feels less lonely from the first morning.
 """
 
 import os
 
 ENTRY = (
-    "Wash one cup, dry it, and put it away; when life feels too big "
-    "to fix, finish something your hands can hold."
+    "Tonight, tuck a note in your coat pocket: one name to greet "
+    "tomorrow, so a beginning feels less lonely."
 )
 
 

@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/sensuals/fresh-start-line-01/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
 
 One sentence of advice for someone starting over, small enough to do
-today: wash one cup, dry it, and put it away, because a finished
-thing your hands can hold is proof that today can be put right.
-Written to `/output/entry.txt` by `main.py`.
+tonight: tuck a note in your coat pocket with one name to greet
+tomorrow, so the beginning starts with a face in it and feels less
+lonely. Written to `/output/entry.txt` by `main.py`.
 
 ## Run it
 
