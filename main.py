@@ -1,17 +1,17 @@
 """Fresh Start Advice: one line for someone starting over.
 
 The line moves the first step to tonight, where anyone can do it
-alone: tuck a note in a coat pocket with one name to greet
-tomorrow. The greeting is planned tonight and carried out
-tomorrow, so the new beginning starts with a face in it and
-feels less lonely from the first morning.
+alone: make tomorrow's first five minutes easy. Shoes ready and
+water poured remove the morning friction, and one kind word
+waiting turns the first minutes into proof that the new beginning
+was already cared for the night before.
 """
 
 import os
 
 ENTRY = (
-    "Tonight, tuck a note in your coat pocket: one name to greet "
-    "tomorrow, so a beginning feels less lonely."
+    "Tonight, make tomorrow's first five minutes easy: shoes "
+    "ready, water poured, one kind word waiting."
 )
 
 
